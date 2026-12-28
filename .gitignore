@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+config.local.*
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Java / Maven build output
+har_dashboard/target/
+**/target/
+
+# Local database / dumps
+*.sqlitedb
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Large or generated experiment outputs (review before force-adding)
+# Uncomment if you decide not to version datasets or trained models:
+# hardware_data/*.csv
+# models/*.joblib
+
+# Do not ignore source documentation assets:
+# docs/images/
+# docs/demo/

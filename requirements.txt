@@ -1,0 +1,8 @@
+# Python dependencies for the ESP32 + ADXL345 HAR application
+# The saved Random Forest model was serialized with scikit-learn 1.6.1.
+scikit-learn==1.6.1
+numpy
+pandas
+joblib
+pyserial
+psycopg[binary]>=3.2,<4
